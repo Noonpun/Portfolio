@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Portfolio Mockup</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0B0B14;
+    --box-border: #FFFFFF;
+    --red: #E8394A;
+    --purple: #6C5CE7;
+    --text: #FFFFFF;
+    --muted: #9A9AB0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Space Mono', monospace;
+    margin: 0;
+    padding: 40px 20px;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .pixel {
+    font-family: 'Press Start 2P', monospace;
+    line-height: 1.8;
+  }
+  .box {
+    border: 3px solid var(--box-border);
+    padding: 28px;
+    margin-bottom: 40px;
+    position: relative;
+  }
+  .box::before {
+    content: "";
+    position: absolute;
+    top: 6px; left: 6px; right: 6px; bottom: 6px;
+    border: 1px solid rgba(255,255,255,0.15);
+    pointer-events: none;
+  }
+  .eyebrow {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 10px;
+    color: var(--red);
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+    display: block;
+  }
+  h1.pixel { font-size: 22px; color: var(--text); margin: 0 0 12px; }
+  h2.pixel { font-size: 13px; color: var(--purple); margin: 0 0 20px; letter-spacing: 1px; }
+  .typewriter {
+    overflow: hidden;
+    border-right: 2px solid var(--red);
+    white-space: nowrap;
+    animation: typing 3s steps(60, end), blink 0.7s step-end infinite;
+  }
+  @keyframes typing { from { width: 0 } to { width: 100% } }
+  @keyframes blink { 50% { border-color: transparent } }
+  .menu {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+  .menu-item {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 10px;
+    border: 2px solid var(--text);
+    padding: 10px 14px;
+    color: var(--text);
+  }
+  .menu-item.active { border-color: var(--red); color: var(--red); }
+  .exp-item { margin-bottom: 22px; padding-left: 16px; border-left: 2px solid var(--purple); }
+  .exp-title { font-weight: 700; color: var(--text); }
+  .exp-sub { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .tag {
+    border: 1px solid var(--purple);
+    color: var(--purple);
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+  .hp-bar {
+    height: 14px;
+    background: #222;
+    border: 2px solid var(--text);
+    margin: 4px 0 18px;
+    position: relative;
+  }
+  .hp-fill { height: 100%; background: var(--red); }
+  .contact a {
+    color: var(--red);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+  }
+  .footer-note { color: var(--muted); font-size: 11px; text-align: center; margin-top: 20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="menu">
+    <div class="menu-item active">WORK</div>
+    <div class="menu-item">SKILLS</div>
+    <div class="menu-item">ABOUT</div>
+    <div class="menu-item">CONTACT</div>
+  </div>
+
+  <div class="box">
+    <span class="eyebrow">* VIDEO EDITOR</span>
+    <h1 class="pixel typewriter">Neurotic Noon</h1>
+    <p style="margin-top:16px;">I edit story-driven video essays, commentary, and gaming content
+    with strong pacing and a distinctive visual style. Self-taught editing my own
+    psychology YouTube channel, <strong>Neurotic Noon</strong> (2,300+ subs) — where I
+    handle everything from scripting structure to final cut.</p>
+  </div>
+
+  <div class="box">
+    <h2 class="pixel">// DEMO REEL</h2>
+    <div style="border:2px solid var(--text); aspect-ratio:16/9;">
+      <iframe width="100%" height="100%" src="https://www.youtube.com/embed/BBqdq62sfdg"
+        title="Demo Reel" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen style="display:block;"></iframe>
+    </div>
+  </div>
+
+  <div class="box">
+    <h2 class="pixel">// EXPERIENCE</h2>
+
+    <div class="exp-item">
+      <div class="exp-title">Editor & Creator — Neurotic Noon (ongoing)</div>
+      <div class="exp-sub">Psychology / commentary YouTube channel</div>
+      <p>Write, edit, and publish story-driven commentary — video essays, Reddit-story
+      psychoanalysis, and gaming content. Full creative control over pacing, visual
+      style, and motion graphics.</p>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-title">Graphic Designer — Psychotherapy Clinic (3+ yrs)</div>
+      <div class="exp-sub">Instagram content & visual branding</div>
+      <p>Built a consistent visual identity across a high-volume content calendar
+      for a mental health practice.</p>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-title">Test & Experimental Work</div>
+      <div class="exp-sub">Bodycam short · AI-narrated Reddit stories</div>
+      <p>Explored formats outside my main channel.</p>
+    </div>
+  </div>
+
+  <div class="box">
+    <h2 class="pixel">// SKILLS</h2>
+
+    <div>Editing (Filmora)</div>
+    <div class="hp-bar"><div class="hp-fill" style="width:92%"></div></div>
+
+    <div>Motion Graphics</div>
+    <div class="hp-bar"><div class="hp-fill" style="width:80%"></div></div>
+
+    <div>Pixel Art & Custom Assets</div>
+    <div class="hp-bar"><div class="hp-fill" style="width:90%"></div></div>
+
+    <div>Pacing & Story Structure</div>
+    <div class="hp-bar"><div class="hp-fill" style="width:88%"></div></div>
+
+    <div class="tags">
+      <div class="tag">Video Essays</div>
+      <div class="tag">Story Narration</div>
+      <div class="tag">Gaming Content</div>
+      <div class="tag">Comedic / Commentary</div>
+      <div class="tag">Branding</div>
+    </div>
+  </div>
+
+  <div class="box">
+    <h2 class="pixel">// RATES</h2>
+    <p>Rates available on request — happy to discuss scope and find something
+    that fits your project.</p>
+  </div>
+
+  <div class="box">
+    <h2 class="pixel">// CONTACT</h2>
+    <div class="contact">
+      <a href="mailto:Pouryathri@gmail.com">✉ Pouryathri@gmail.com</a>
+      <a href="https://youtu.be/BBqdq62sfdg" target="_blank">▶ Watch the Demo Reel</a>
+      <a href="http://www.youtube.com/@Neurotic_Noon" target="_blank">◆ Neurotic Noon Channel</a>
+    </div>
+  </div>
+
+  <div class="footer-note">* Press START to begin working together *</div>
+
+</div>
+</body>
+</html>
